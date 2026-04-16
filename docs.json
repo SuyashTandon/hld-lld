@@ -1,0 +1,96 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "sequoia",
+  "name": "hld-lld",
+  "colors": {
+    "primary": "#16A34A",
+    "light": "#07C983",
+    "dark": "#15803D"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Guide",
+        "groups": [
+          {
+            "group": "Introduction",
+            "pages": ["index"]
+          },
+          {
+            "group": "Foundations",
+            "pages": [
+              "foundations/what-is-system-design",
+              "foundations/key-concepts",
+              "foundations/how-to-approach"
+            ]
+          },
+          {
+            "group": "High Level Design",
+            "pages": [
+              "hld/building-blocks",
+              "hld/patterns",
+              "hld/case-studies"
+            ]
+          },
+          {
+            "group": "Low Level Design",
+            "pages": [
+              "lld/oop-principles",
+              "lld/design-patterns",
+              "lld/case-studies"
+            ]
+          },
+          {
+            "group": "Interview Prep",
+            "pages": [
+              "interview/structure",
+              "interview/common-mistakes",
+              "interview/practice-problems"
+            ]
+          },
+          {
+            "group": "Resources",
+            "pages": ["resources/index"]
+          }
+        ]
+      }
+    ]
+  },
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Support",
+        "href": "mailto:hi@mintlify.com"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Dashboard",
+      "href": "https://dashboard.mintlify.com"
+    }
+  },
+  "contextual": {
+    "options": [
+      "copy",
+      "view",
+      "chatgpt",
+      "claude",
+      "perplexity",
+      "mcp",
+      "cursor",
+      "vscode"
+    ]
+  },
+  "footer": {
+    "socials": {
+      "x": "https://x.com/mintlify",
+      "github": "https://github.com/mintlify",
+      "linkedin": "https://linkedin.com/company/mintlify"
+    }
+  }
+}
